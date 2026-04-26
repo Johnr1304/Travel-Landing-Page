@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  <title>Travel World</title>
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER
+  ============================== -->
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+  <header>
+    <a href="#" class="logo">Travel <span>World</span></a>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">Features</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+    <label for="menu-toggle" class="hamburger-label">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+  </header>
+
+  <div class="mobile-menu">
+    <a href="#">Home</a>
+    <a href="#about">Features</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- ==============================
+         HERO SECTION
+    ============================== -->
+    <section class="hero" id="home">
+
+      <!-- Background travel photo -->
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1600&auto=format&fit=crop"
+        alt="Beautiful travel landscape with mountains and sky"
+      />
+
+      <!-- Dark overlay -->
+      <div class="hero-overlay"></div>
+
+      <!-- Text content -->
+      <div class="hero-content">
+        <p class="tagline">✈ Your next adventure awaits</p>
+        <h1>Explore the World <br /><span>Like Never Before</span></h1>
+        <p>Discover breathtaking destinations, plan your perfect trip, and create memories that last a lifetime — all in one place.</p>
+        <a href="#destinations">See Destinations ➜</a>
+      </div>
+
+    </section>
+
+    <!-- ==============================
+         ABOUT / FEATURES SECTION
+    ============================== -->
+    <section class="about" id="about">
+
+      <div class="about-top">
+        <p class="section-tag">Who We Are</p>
+        <h2>Travel Smarter, Live Better</h2>
+        <p>We help travelers like you discover amazing places around the world. From planning to booking, we make every step of your journey easy and fun.</p>
+      </div>
+
+      <!-- Mission statement with photo behind it -->
+      <div class="mission-banner">
+        <img
+          src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1400&auto=format&fit=crop"
+          alt="Beautiful travel scenery"
+        />
+        <div class="mission-text">
+          <p>"Travel is not just about going somewhere new — it is about discovering a new version of yourself along the way. We are here to guide every step of that journey."</p>
+        </div>
+      </div>
+
+      <!-- Feature cards with images -->
+      <div class="features-row">
+
+        <div class="feature-card">
+          <img
+            src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600&auto=format&fit=crop"
+            alt="Smart search feature"
+          />
+          <div class="f-body">
+            <div class="f-icon">🔍</div>
+            <h3>Smart Search</h3>
+            <p>Find the best destinations based on your budget, travel style, and the time you have available.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <img
+            src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?w=600&auto=format&fit=crop"
+            alt="Expert guides"
+          />
+          <div class="f-body">
+            <div class="f-icon">👥</div>
+            <h3>Expert Guides</h3>
+            <p>Travel alongside trusted local guides who know every hidden gem and secret spot in their city.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <img
+            src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?w=600&auto=format&fit=crop"
+            alt="Safe travel"
+          />
+          <div class="f-body">
+            <div class="f-icon">🛡️</div>
+            <h3>Safe Travel</h3>
+            <p>We provide round-the-clock support, travel insurance options, and live safety updates for every trip.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <img
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&auto=format&fit=crop"
+            alt="Top rated hotels"
+          />
+          <div class="f-body">
+            <div class="f-icon">⭐</div>
+            <h3>Top Hotels</h3>
+            <p>Stay in carefully hand-picked hotels, resorts, and guesthouses at the very best prices available.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         DESTINATIONS SECTION
+    ============================== -->
+    <section class="destinations" id="destinations">
+
+      <p class="section-tag">Where to Next</p>
+      <h2>Popular Destinations</h2>
+      <p>Pick your next adventure from our most loved travel spots around the globe.</p>
+
+      <div class="dest-grid">
+
+        <!-- Destination 1: Patagonia -->
+        <div class="dest-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&auto=format&fit=crop"
+              alt="Patagonia mountains and lakes"
+            />
+            <span class="badge">🏔️ Adventure</span>
+          </div>
+          <div class="card-body">
+            <p class="region">South America · Chile &amp; Argentina</p>
+            <h3>Patagonia</h3>
+            <p>A stunning land of glaciers, jagged mountains, and wild untouched nature. The perfect place for hikers and adventure lovers.</p>
+            <span class="tag">✈ Best: Oct – Apr</span>
+          </div>
+        </div>
+
+        <!-- Destination 2: Rajasthan -->
+        <div class="dest-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&auto=format&fit=crop"
+              alt="Rajasthan palace and desert"
+            />
+            <span class="badge">🏯 Culture</span>
+          </div>
+          <div class="card-body">
+            <p class="region">Asia · India</p>
+            <h3>Rajasthan</h3>
+            <p>Explore colourful grand forts, vibrant markets, and the vast golden desert spreading under a wide open sky.</p>
+            <span class="tag">✈ Best: Nov – Mar</span>
+          </div>
+        </div>
+
+        <!-- Destination 3: Norwegian Fjords -->
+        <div class="dest-card">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&auto=format&fit=crop"
+              alt="Norwegian fjords and northern lights"
+            />
+            <span class="badge">🌊 Nature</span>
+          </div>
+          <div class="card-body">
+            <p class="region">Europe · Norway</p>
+            <h3>Norwegian Fjords</h3>
+            <p>Sail through deep blue fjords, watch massive waterfalls, and if you are lucky, catch the Northern Lights at night.</p>
+            <span class="tag">✈ Best: Jun – Aug</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         CONTACT SECTION
+    ============================== -->
+    <section class="contact" id="contact">
+
+      <p class="section-tag">Say Hello</p>
+      <h2>Get In Touch</h2>
+      <p>Have a question or want to plan a trip? Send us a message and we will get back to you within 24 hours.</p>
+
+      <form onsubmit="handleForm(event)">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your dream destination..." required></textarea>
+
+        <button type="submit">Send Message ➜</button>
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer>
+    <div class="footer-logo">Travel <span>World</span></div>
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#about">Features</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p>&copy; 2024 Travel World. All rights reserved.</p>
+  </footer>
+</body>
+</html>
